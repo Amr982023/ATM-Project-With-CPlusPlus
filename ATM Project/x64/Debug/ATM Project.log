@@ -1,0 +1,3 @@
+﻿  ATM Project.cpp
+C:\Users\amr98\source\repos\ATM Project\ATM Project\ATM Project.cpp(29,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  ATM Project.vcxproj -> C:\Users\amr98\source\repos\ATM Project\x64\Debug\ATM Project.exe
